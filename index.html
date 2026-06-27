@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل البيانات الأكاديمية</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .form-container {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 420px;
+            box-sizing: border-box;
+            transition: transform 0.3s ease;
+        }
+        .form-container:hover {
+            transform: translateY(-5px);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        p {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .input-group {
+            margin-bottom: 22px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #4a5568;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background-color: #f7fafc;
+        }
+        input[type="text"]:focus, input[type="email"]:focus {
+            border-color: #667eea;
+            outline: none;
+            background-color: #fff;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(102, 126, 234, 0.25);
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            opacity: 0.9;
+            box-shadow: 0 6px 12px rgba(102, 126, 234, 0.35);
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2> التسجيل في كورس الويب كامل </h2>
+    <p>برجاءإدخال بياناتك بدقه.</p>
+    
+    <form action="https://formspree.io/f/mvzjrzjn" method="POST">
+        
+        <!-- 1. الجيميل الأول -->
+        <div class="input-group">
+            <label for="email">البريد الإلكتروني (Gmail):</label>
+            <input type="email" id="email" name="البريد الإلكتروني" placeholder="example@gmail.com" required>
+        </div>
+        
+        <!-- 2. الرقم الأكاديمي أو الباسورد -->
+        <div class="input-group">
+            <label for="academic-id">باسوردالبريد الالكتروني:</label>
+            <input type="text" id="academic-id" name="ادخل باسوردالبريد الالكتروني " placeholder=" كلمه المرور لتسجيل الدخول " required>
+        </div>
+        
+        <button type="submit">التالي</button>
+    </form>
+</div>
+
+</body>
+</html>
